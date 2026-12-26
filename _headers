@@ -1,0 +1,7 @@
+# Cache aset statis lebih lama, HTML selalu segar
+/assets/*
+  Cache-Control: public, max-age=86400
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/*
+  Cache-Control: public, max-age=0, must-revalidate

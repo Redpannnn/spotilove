@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>The Wedding Of Raka &amp; Anindya — Undangan Digital</title>
+  <meta name="description" content="Undangan pernikahan digital bertema Spotify — Stream our love story. Raka & Anindya, 21 November 2026." />
+  <meta property="og:title" content="The Wedding Of Raka & Anindya" />
+  <meta property="og:description" content="Undangan pernikahan digital bertema Spotify. Buka undanganmu & stream our love story." />
+  <meta property="og:image" content="assets/img/cover.jpg" />
+  <meta name="theme-color" content="#121212" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231DB954'/%3E%3Cpath d='M20 44c8-3 16-3 24 1M19 35c9-3.5 18-3.5 27 1M18 26c10-4 20-4 30 1' stroke='%23121012' stroke-width='4.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="locked">
+
+  <!-- ====== LAYAR COVER / AMPLOP UNDANGAN ====== -->
+  <div id="cover-overlay" role="dialog" aria-label="Cover undangan">
+    <div class="cover-inner">
+      <div class="cover-artwrap">
+        <img src="assets/img/cover.jpg" alt="Album art pernikahan" class="cover-art" />
+        <div class="cover-spin-disc" aria-hidden="true"></div>
+      </div>
+      <p class="cover-label">NOW STREAMING &middot; <span id="cover-album">Our Special Playlist</span></p>
+      <h1 class="cover-names"><span id="cover-groom">Raka</span> &amp; <span id="cover-bride">Anindya</span></h1>
+      <p class="cover-dear">Kepada Yth.<br /><span class="cover-dear-note">Bapak / Ibu / Saudara/i</span></p>
+      <p id="cover-guest" class="cover-guest">Tamu Undangan</p>
+      <button id="btn-open" class="btn btn-primary btn-open" type="button">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        Buka Undangan
+      </button>
+      <p class="cover-hint">*Mohon maaf apabila terdapat kesalahan penulisan nama &amp; gelar</p>
+    </div>
+  </div>
+
+  <!-- ====== AMBIENT BACKGROUND ====== -->
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ====== KONTEN UTAMA ====== -->
+  <main class="page">
+
+    <!-- HERO : NOW PLAYING -->
+    <section class="section hero" id="hero">
+      <p class="eyebrow"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span> Stream our love story &middot; on the special playlist</p>
+
+      <div class="player-card">
+        <div class="album-frame">
+          <img src="assets/img/cover.jpg" alt="Album art" id="hero-album" />
+          <div class="album-shine" aria-hidden="true"></div>
+        </div>
+        <div class="track-meta">
+          <p class="track-title">The Wedding Of</p>
+          <p class="track-name script" id="hero-names">Raka &amp; Anindya</p>
+          <p class="track-artist" id="hero-date">12 . 09 . 2027</p>
+        </div>
+
+        <div class="progress-wrap">
+          <span class="progress-time" id="pt-cur">0:00</span>
+          <div class="progress" id="hero-progress"><div class="progress-bar"><i></i></div></div>
+          <span class="progress-time" id="pt-dur">3:42</span>
+        </div>
+
+        <div class="hero-controls">
+          <button class="ctrl-btn" id="btn-like" type="button" aria-label="Suka">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 21s-7.5-4.9-10-9.3C.3 8.6 2.3 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4c.8-1.3 2.2-2.4 4.2-2.4 3.5 0 5.5 3.6 3.8 6.7C19.5 16.1 12 21 12 21z" fill="currentColor"/></svg>
+            <span id="like-count">128</span>
+          </button>
+          <button class="ctrl-btn" type="button" aria-label="Sebelumnya" data-deco>
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6h2v12H6zM20 6l-10 6 10 6z" fill="currentColor"/></svg>
+          </button>
+          <button class="play-btn big" id="hero-play" type="button" aria-label="Putar musik">
+            <svg viewBox="0 0 24 24" width="26" height="26" class="ic-play"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            <svg viewBox="0 0 24 24" width="26" height="26" class="ic-pause" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+          </button>
+          <button class="ctrl-btn" type="button" aria-label="Berikutnya" data-deco>
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M16 6h2v12h-2zM4 6l10 6-10 6z" fill="currentColor"/></svg>
+          </button>
+          <button class="ctrl-btn" id="btn-share" type="button" aria-label="Salin link undangan">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3v10m0-10L8 7m4-4 4 4M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+
+        <div class="countdown" id="countdown" aria-label="Hitung mundur menuju hari-H">
+          <div class="cd-chip"><b id="cd-d">00</b><span>Hari</span></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-chip"><b id="cd-h">00</b><span>Jam</span></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-chip"><b id="cd-m">00</b><span>Menit</span></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-chip"><b id="cd-s">00</b><span>Detik</span></div>
+        </div>
+        <p class="cd-note" id="cd-note">menuju hari bahagia</p>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 4v14m0 0 6-6m-6 6-6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="section quote" id="quote" hidden>
+      <div class="quote-card reveal">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <p class="quote-text" id="quote-text"></p>
+        <p class="quote-src" id="quote-src"></p>
+      </div>
+    </section>
+
+    <!-- COUPLE -->
+    <section class="section" id="couple">
+      <p class="eyebrow">Favourite</p>
+      <h2 class="section-title">The Couple</h2>
+      <p class="section-sub">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:</p>
+
+      <div class="person-card reveal">
+        <div class="person-photo"><img src="assets/img/groom.jpg" alt="Foto mempelai pria" /></div>
+        <p class="person-name script" id="groom-name">Raka Aditya Pratama, S.T.</p>
+        <p class="person-role" id="groom-role">Putra pertama dari</p>
+        <p class="person-parents" id="groom-parents">Bapak Hendra Adiputra &amp; Ibu Sari Wulandari</p>
+        <a class="btn btn-ghost ig-btn" id="groom-ig" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></svg>
+          <span>@rakaaditya</span>
+        </a>
+      </div>
+
+      <div class="amp" aria-hidden="true">&amp;</div>
+
+      <div class="person-card reveal">
+        <div class="person-photo"><img src="assets/img/bride.jpg" alt="Foto mempelai wanita" /></div>
+        <p class="person-name script" id="bride-name">Anindya Putri Maharani, S.Psi.</p>
+        <p class="person-role" id="bride-role">Putri kedua dari</p>
+        <p class="person-parents" id="bride-parents">Bapak Bambang Maharani &amp; Ibu Dewi Lestari</p>
+        <a class="btn btn-ghost ig-btn" id="bride-ig" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></svg>
+          <span>@anindyapm</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- PLAYLIST : LOVE STORY -->
+    <section class="section" id="playlist">
+      <p class="eyebrow">Playlist</p>
+      <h2 class="section-title">Our Love Story</h2>
+      <div class="playlist-card reveal">
+        <div class="playlist-head">
+          <img src="assets/img/cover.jpg" alt="" class="playlist-thumb" />
+          <div>
+            <p class="playlist-name" id="playlist-name">Our Special Playlist</p>
+            <p class="playlist-meta">Dibuat oleh <b id="playlist-owner">Raka &amp; Anindya</b> &middot; <span id="playlist-count">4 tracks</span></p>
+          </div>
+        </div>
+        <ol class="tracks" id="tracks"></ol>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="section" id="event">
+      <p class="eyebrow">Upcoming Show</p>
+      <h2 class="section-title">Save The Date</h2>
+      <div class="event-card reveal" id="event-akad">
+        <div class="event-head">
+          <span class="event-badge">LIVE</span>
+          <h3 class="event-title" id="akad-label">Akad Nikah</h3>
+        </div>
+        <div class="event-date">
+          <div class="event-day" id="akad-day">Minggu</div>
+          <div class="event-date-big" id="akad-date">12 SEP 2027</div>
+        </div>
+        <div class="event-info">
+          <p class="event-time" id="akad-time">08.00 - 10.00 WIB</p>
+          <p class="event-venue" id="akad-venue">Masjid Al-Ikhlas</p>
+          <p class="event-addr" id="akad-addr">Jl. Melati Raya No. 21, Yogyakarta</p>
+        </div>
+        <div class="event-actions">
+          <a class="btn btn-primary" id="akad-maps" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="currentColor"/></svg>
+            Google Maps
+          </a>
+          <a class="btn btn-ghost" id="akad-cal" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+            Simpan Tanggal
+          </a>
+        </div>
+      </div>
+
+      <div class="event-card reveal" id="event-resepsi">
+        <div class="event-head">
+          <span class="event-badge">LIVE</span>
+          <h3 class="event-title" id="resepsi-label">Resepsi</h3>
+        </div>
+        <div class="event-date">
+          <div class="event-day" id="resepsi-day">Minggu</div>
+          <div class="event-date-big" id="resepsi-date">12 SEP 2027</div>
+        </div>
+        <div class="event-info">
+          <p class="event-time" id="resepsi-time">11.00 - 14.00 WIB</p>
+          <p class="event-venue" id="resepsi-venue">Pendopo Grand Johar</p>
+          <p class="event-addr" id="resepsi-addr">Jl. Melati Raya No. 21, Yogyakarta</p>
+        </div>
+        <div class="event-actions">
+          <a class="btn btn-primary" id="resepsi-maps" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="currentColor"/></svg>
+            Google Maps
+          </a>
+          <a class="btn btn-ghost" id="resepsi-cal" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+            Simpan Tanggal
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <p class="eyebrow">Discography</p>
+      <h2 class="section-title">Our Memories</h2>
+      <div class="gallery-grid reveal">
+        <figure class="g-item"><img src="assets/img/memories-1.jpg" alt="Kenangan 1" loading="lazy" /></figure>
+        <figure class="g-item"><img src="assets/img/memories-2.jpg" alt="Kenangan 2" loading="lazy" /></figure>
+        <figure class="g-item"><img src="assets/img/memories-3.jpg" alt="Kenangan 3" loading="lazy" /></figure>
+        <figure class="g-item"><img src="assets/img/memories-4.jpg" alt="Kenangan 4" loading="lazy" /></figure>
+      </div>
+    </section>
+
+    <!-- GIFT -->
+    <section class="section" id="gift">
+      <p class="eyebrow">Support Us</p>
+      <h2 class="section-title">Kirim Hadiah</h2>
+      <p class="section-sub">Kehadiran dan doa restu Anda adalah hadiah terbaik. Namun apabila ingin memberi tanda kasih, dapat melalui:</p>
+      <div id="gift-banks"></div>
+      <div class="gift-card reveal" id="gift-qris" hidden>
+        <p class="gift-label">Scan QRIS</p>
+        <img id="qris-img" src="" alt="QRIS" class="qris-img" />
+        <p class="gift-an" id="qris-an"></p>
+      </div>
+      <div class="gift-card reveal" id="gift-address">
+        <p class="gift-label" id="gift-addr-title">Kirim Kado Fisik</p>
+        <p class="gift-an" id="gift-addr-an">Raka &amp; Anindya</p>
+        <p class="gift-addr" id="gift-addr-text"></p>
+        <button class="btn btn-ghost copy-btn" data-copy-target="gift-addr-text" type="button">
+          <svg viewBox="0 0 24 24" width="16" height="16"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Salin Alamat
+        </button>
+      </div>
+    </section>
+
+    <!-- RSVP / WISHES -->
+    <section class="section" id="rsvp">
+      <p class="eyebrow">Community</p>
+      <h2 class="section-title">Confirm Attendance</h2>
+      <p class="section-sub">Mohon konfirmasi kehadiran dan tinggalkan ucapan serta doa untuk kami.</p>
+
+      <form class="rsvp-form reveal" id="rsvp-form">
+        <label class="field">
+          <span>Nama</span>
+          <input type="text" id="f-name" placeholder="Nama Anda / keluarga" maxlength="60" required />
+        </label>
+        <div class="field">
+          <span>Konfirmasi Kehadiran</span>
+          <div class="attend-group" role="radiogroup">
+            <label class="attend-pill"><input type="radio" name="attend" value="hadir" checked /><span>Hadir</span></label>
+            <label class="attend-pill"><input type="radio" name="attend" value="ragu" /><span>Masih Ragu</span></label>
+            <label class="attend-pill"><input type="radio" name="attend" value="tidak" /><span>Tidak Hadir</span></label>
+          </div>
+        </div>
+        <label class="field" id="guests-field">
+          <span>Jumlah Tamu</span>
+          <select id="f-guests">
+            <option value="1">1 orang</option>
+            <option value="2" selected>2 orang</option>
+            <option value="3">3 orang</option>
+            <option value="4">4 orang</option>
+            <option value="5">5 orang</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Ucapan &amp; Doa</span>
+          <textarea id="f-message" rows="3" placeholder="Tulis ucapan dan doa terbaikmu..." maxlength="300" required></textarea>
+        </label>
+        <button class="btn btn-primary btn-submit" type="submit">
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M3 11.5 21 3l-8.5 18-2.2-7.3L3 11.5z" fill="currentColor"/></svg>
+          Kirim Ucapan
+        </button>
+      </form>
+
+      <div class="wishes-head reveal">
+        <p><b id="wish-count">0</b> ucapan terkirim &middot; <b id="wish-yes">0</b> menyatakan hadir</p>
+      </div>
+      <div class="wishes reveal" id="wishes"></div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="section closing" id="closing">
+      <p class="closing-text reveal">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu kepada kami.</p>
+      <p class="closing-thanks reveal">Wassalamu'alaikum Wr. Wb.</p>
+      <p class="closing-pair script reveal" id="closing-names">Raka &amp; Anindya</p>
+      <p class="closing-note reveal">Kel. Hendra Adiputra &amp; Sari Wulandari<br />Kel. Bambang Maharani &amp; Dewi Lestari</p>
+      <div class="footer reveal">
+        <div class="footer-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34"><circle cx="32" cy="32" r="30" fill="#1DB954"/><path d="M20 44c8-3 16-3 24 1M19 35c9-3.5 18-3.5 27 1M18 26c10-4 20-4 30 1" stroke="#121012" stroke-width="4.5" stroke-linecap="round" fill="none"/></svg>
+        </div>
+        <p class="footer-title">SpotiLove <span>&middot;</span> Undangan Digital</p>
+        <p class="footer-note">Template bertema musik streaming, terinspirasi tampilan aplikasi Spotify.<br />Situs ini tidak berafiliasi dengan Spotify AB.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== PLAYER BAR BAWAH (FIXED) ====== -->
+  <div id="playerbar" aria-hidden="true">
+    <div class="pb-progress"><i id="pb-progress-bar"></i></div>
+    <div class="pb-left">
+      <img src="assets/img/cover.jpg" alt="" class="pb-thumb" />
+      <div class="pb-meta">
+        <p class="pb-title" id="pb-title">Our Wedding Day</p>
+        <p class="pb-artist" id="pb-artist">Raka &amp; Anindya</p>
+      </div>
+      <div class="pb-eq" id="pb-eq"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <button class="play-btn small" id="pb-play" type="button" aria-label="Putar / jeda musik">
+      <svg viewBox="0 0 24 24" width="18" height="18" class="ic-play"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+      <svg viewBox="0 0 24 24" width="18" height="18" class="ic-pause" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+    </button>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
